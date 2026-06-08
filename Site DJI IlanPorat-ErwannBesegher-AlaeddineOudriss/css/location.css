@@ -1,0 +1,120 @@
+
+
+/* -------------------- Corps du site -------------------- */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+h1 {
+    padding-left: 25px;
+}
+#validation {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #0070D5;
+    color: white; 
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#validation:hover {
+    background-color: #0056a3;
+}
+
+#conteneur-principal {
+    display: flex;
+    flex-direction: row;
+    align-items: left;
+    width: 100%;
+    padding: 20px;
+    gap: 10px;
+}
+
+#partie-gauche {
+    display: flex;
+    flex-direction: row;
+    align-items: top;
+    width: 100%;
+    gap: 10px;
+}
+#partie-gauche2 {
+    display: flex;
+    flex-direction: row;
+    align-items: top;
+    width: 40%;
+    gap: 10px;
+}
+
+#formulaire-location {
+    flex: 30%;
+    box-sizing: border-box;
+}
+
+#localisation {
+    flex: 70%;
+    background-color: #d3d3d3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 50px;
+}
+
+
+#localisation2{
+    flex: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     margin-right: 50px;
+
+}
+#localisation::after {
+    content: "VALIDER LA RECHERCHE";
+    color: #555555;
+    font-weight: bold;
+    font-size: 24px;
+    
+}
+.vehicle-image {
+    display: none;
+    max-width: 100%;
+}
+
+#velo:checked ~ #cadre-image-vehicule #img-velo,
+#hoverboard:checked ~ #cadre-image-vehicule #img-hoverboard,
+#drone_personel:checked ~ #cadre-image-vehicule #img-drone_personel,
+#drone2:checked ~ #cadre-image-vehicule #img-drone2 {
+    display: block;
+}
+
+#velo:checked ~ #cadre-image-vehicule .texte-choix,
+#hoverboard:checked ~ #cadre-image-vehicule .texte-choix,
+#drone_personel:checked ~ #cadre-image-vehicule .texte-choix,
+#drone2:checked ~ #cadre-image-vehicule .texte-choix {
+    display: none;
+}
+
+/* -------------------- Formulaire et Boutons -------------------- */
+
+.champ-destination {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+button[type="button"] {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #0070D5;
+    color: rgb(0, 0, 255);
+    border: none;
+    border-radius: 5px;
+}
+

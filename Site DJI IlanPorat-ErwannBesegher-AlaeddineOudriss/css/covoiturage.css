@@ -1,0 +1,116 @@
+/* partie sur le covoiturage ( le choix) */
+
+.covoit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 30px auto;
+    position: relative; 
+}
+
+.covoit img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.contenu_covoit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.covoit h2 {
+    margin-bottom: 20px;
+}
+
+
+.champ_covoit {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 250px;
+
+}
+
+.champ_covoit label {
+    font-weight: bold;
+}
+
+.champ_covoit select,
+.champ_covoit input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+
+.covoit .btn {
+    margin-top: 20px;
+    background-color: #0070D5
+}
+
+.img.carte {
+    display: block;
+    margin: 30px auto;
+    max-width: 90%;
+}
+
+
+menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+    padding: 0;
+}
+
+.deroulant {
+    position: relative;
+    cursor: pointer;
+}
+
+.titre {
+    font-weight: bold;
+}
+
+.titre:hover {
+    color: #DFDEE3;
+}
+
+.sous_menu {
+    display: none;
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #ccc;
+    min-width: 150px;
+}
+
+.deroulant:hover .sous_menu {
+    display: block;
+}
+
+.sous_menu li {
+    padding: 8px 15px;
+}
+
+.sous_menu li:hover {
+    background-color: #DFDEE3;
+}
+
+/* affichage img carte */
+.img_carte {
+    width: 100%;
+}

@@ -1,0 +1,28 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.container #bouton1, 
+#bouton2 {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 70px;
+    width: 300px;
+}
+
+.container img{ 
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.options {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+}

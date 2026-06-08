@@ -1,0 +1,128 @@
+/* -------------------- Importation de la police -------------------- */
+@font-face {
+    font-family: montserrat;
+    src: url("https://use.typekit.net/ofe6oku.css");
+}
+
+
+/* -------------------- Style des boutons -------------------- */
+.btn{
+    font-family: "montserrat", sans-serif;
+    color: black;
+
+    border-width: 3px;
+    border-style: solid;
+    border-color: white;
+    border-radius: 30px;
+    
+    background-color: white;
+}
+
+.btn:hover{
+    color: white;
+    background-color: transparent;
+    border-color: white;
+}
+
+#btn-nav{
+    background-color: #0070D5;
+    color: white;
+    height: 30px;
+    border-radius: 15px
+}
+
+#btn-nav:hover{
+    background-color: #65a5dd;
+}
+
+
+/* -------------------- Barre de navigation -------------------- */
+#navbar{
+    font-family: "montserrat", sans-serif;
+    background-color: white;
+    color: #141414;
+
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+    grid-template-areas: "a b c";
+}
+
+#navbar img {
+    height: 45px;
+    padding: 0;
+    margin: 0;
+
+    grid-area: a;
+
+    align-self: center;
+}
+
+#navbar h1 {
+    height: 45px;
+    padding: 0;
+    margin: 0;
+
+    grid-area: b;
+
+    align-self: center;
+}
+
+#navbar button {
+    height: 30px;
+    padding: 0;
+    margin: 0;
+
+    grid-area: c;
+
+    align-self: center;
+}
+
+/* -------------------- Corps du site -------------------- */
+body {
+    margin: 0;
+}
+
+/* -------------------- Pied de page -------------------- */
+footer{
+    background-color: #272727;
+    color: white;
+    padding: 10px 5% 10px 5%;
+    font-family: "montserrat", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+footer hr{
+    color: #414141;
+}
+footer h3{
+    text-align: center;
+}
+footer>div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer a{
+    color: white;
+    text-decoration: none;
+}
+footer #liens *{
+    padding: 0 20px 0 20px;
+}
+
+#icons{
+    display: inline;
+}
+.icons{
+    height: 15px;
+    padding: 0 5px 0 5px;
+}
+
+#infos *{
+    padding: 0 20px 0 20px;
+}
